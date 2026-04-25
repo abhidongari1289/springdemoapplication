@@ -1,0 +1,12 @@
+package com.familyleague.prediction.repository;
+
+import java.util.Optional;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.familyleague.prediction.entity.PredictionType;
+
+public interface PredictionTypeRepository extends JpaRepository<PredictionType, Long> {
+
+	Optional<PredictionType> findByCode(String code);
+}
